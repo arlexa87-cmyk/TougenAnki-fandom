@@ -1,0 +1,352 @@
+
+/* ==================================
+   ESTILOS GENERALES
+================================== */
+
+/* Eliminar márgenes y espacios predeterminados */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Desplazamiento suave entre secciones */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Estilos principales del documento */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #101014;
+    color: #f1eeee;
+    line-height: 1.6;
+}
+
+/* Evitar decoraciones en los enlaces */
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ==================================
+   ENCABEZADO Y NAVEGACIÓN
+================================== */
+
+.header {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #151519;
+    border-bottom: 2px solid #721d27;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Logotipo */
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #c13b42;
+}
+
+/* Lista del menú */
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+/* Enlaces de navegación */
+.navbar a {
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #c13b42;
+}
+
+/* ==================================
+   PORTADA PRINCIPAL
+================================== */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+
+    /* Fondo oscuro con degradado */
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10, 10, 14, 0.98),
+            rgba(10, 10, 14, 0.55)
+        ),
+        url("images/fondo.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* Contenido de la portada */
+.hero-content {
+    max-width: 650px;
+}
+
+/* Texto pequeño superior */
+.subtitle {
+    color: #c13b42;
+    letter-spacing: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Título principal */
+.hero h1 {
+    font-size: clamp(45px, 8vw, 90px);
+    color: #ffffff;
+    letter-spacing: 5px;
+    margin: 15px 0;
+}
+
+/* Descripción de la portada */
+.hero-content p {
+    color: #c9c5c5;
+    margin-bottom: 25px;
+}
+
+/* Botón principal */
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background-color: #8d202c;
+    border: 1px solid #c13b42;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #c13b42;
+    transform: translateY(-3px);
+}
+
+/* ==================================
+   ESTILOS DE LAS SECCIONES
+================================== */
+
+.section {
+    padding: 90px 10%;
+}
+
+/* Títulos de cada sección */
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 35px;
+    letter-spacing: 4px;
+    color: #c13b42;
+}
+
+.section-title span {
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* ==================================
+   SECCIÓN HISTORIA
+================================== */
+
+.historia-content {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+/* Imagen de la historia */
+.historia-image {
+    flex: 1;
+}
+
+.historia-image img {
+    width: 100%;
+    border-radius: 8px;
+    border: 2px solid #721d27;
+}
+
+/* Texto de la historia */
+.historia-text {
+    flex: 1;
+}
+
+.historia-text h3 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.historia-text p {
+    color: #bbb;
+    margin-bottom: 15px;
+}
+
+/* ==================================
+   SECCIÓN PERSONAJES
+================================== */
+
+.personajes {
+    background-color: #17171c;
+}
+
+.personajes-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Tarjetas de personajes */
+.personaje-card {
+    background-color: #222228;
+    border: 1px solid #393039;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.personaje-card:hover {
+    transform: translateY(-8px);
+    border-color: #c13b42;
+}
+
+/* Imágenes de los personajes */
+.personaje-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Información de cada personaje */
+.personaje-info {
+    padding: 20px;
+}
+
+.personaje-info h3 {
+    color: #c13b42;
+    margin-bottom: 10px;
+}
+
+.personaje-info p {
+    color: #bbb;
+    font-size: 14px;
+}
+
+/* ==================================
+   SECCIÓN UNIVERSO
+================================== */
+
+.universo-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+/* Tarjetas de los dos linajes */
+.universo-card {
+    padding: 40px;
+    border-radius: 8px;
+    min-height: 200px;
+}
+
+.universo-card h3 {
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+.universo-card p {
+    color: #ddd;
+}
+
+/* Estilo de los Oni */
+.oni {
+    background: linear-gradient(135deg, #54151d, #211216);
+    border-left: 4px solid #c13b42;
+}
+
+/* Estilo de los Momotaro */
+.momotaro {
+    background: linear-gradient(135deg, #252b3c, #141722);
+    border-left: 4px solid #6386bb;
+}
+
+/* ==================================
+   PIE DE PÁGINA
+================================== */
+
+.footer {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #0b0b0e;
+    border-top: 2px solid #721d27;
+}
+
+.footer h2 {
+    color: #c13b42;
+    letter-spacing: 3px;
+}
+
+.footer p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.copyright {
+    margin-top: 15px;
+}
+
+/* ==================================
+   DISEÑO RESPONSIVO
+   Adaptación para celulares y tabletas
+================================== */
+
+@media (max-width: 768px) {
+
+    /* Encabezado en pantallas pequeñas */
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Historia en una sola columna */
+    .historia-content {
+        flex-direction: column;
+    }
+
+    /* Tarjetas de personajes */
+    .personajes-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Tarjetas del universo */
+    .universo-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 60px 7%;
+    }
+
+}
